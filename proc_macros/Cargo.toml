@@ -1,0 +1,13 @@
+[package]
+name = "fecs_proc_macros"
+
+version = { workspace = true }
+edition = { workspace = true }
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1.0.104"
+quote = "1.0.42"
+venial = "0.6.1"

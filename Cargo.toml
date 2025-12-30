@@ -1,0 +1,15 @@
+[package]
+name = "fecs"
+
+version = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+fecs_proc_macros = { path = "proc_macros" }
+
+[workspace]
+members = [".", "proc_macros", "examples/sandbox", "examples/simple"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"

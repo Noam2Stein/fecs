@@ -1,0 +1,8 @@
+[package]
+name = "simple_example"
+
+version = { workspace = true }
+edition = { workspace = true }
+
+[dependencies]
+fecs = { path = "../../" }
